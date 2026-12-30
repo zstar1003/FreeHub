@@ -256,5 +256,21 @@
         "submittedBy": "tumingke0",
         "submittedAt": "2026-10-29",
         "logo": "product/DisconfirmAI.png"
+    },
+    {
+        "name": "Health Vietnam",
+        "nameEn": "Health Vietnam",
+        "summary": "免鉴权远程临床 MCP 服务器、5 个 Agent 技能包与 41 个免费网页健康计算工具",
+        "summaryEn": "Zero-auth clinical Remote MCP server, 5 SKILL.md workflows, and 41 free web health tools",
+        "description": "Health Vietnam 是一个多语言（15 种语言）开放健康参考库，提供 41 个免费网页临床与营养工具（支持隐私本地运算），以及 5 个可安装 SKILL.md 技能包和免鉴权 Streamable HTTP 远程 MCP（https://healthvietnam.com/mcp），开放 37 个参考性健康计算器（含 WHO 亚太区 BMI/TDEE、CKD-EPI 2021 eGFR、ADAG HbA1c），遵循 CC BY 4.0 协议，仅供健康信息参考。",
+        "descriptionEn": "Health Vietnam is a 15-language open health reference library offering 41 free browser-based clinical and nutrition tools, 5 installable SKILL.md agent workflows, and a zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) exposing 37 informational health calculators (including WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c) under CC BY 4.0.",
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "categories": [
+            "AI",
+            "Web 应用",
+            "效率工具"
+        ],
+        "submittedBy": "pluginmd",
+        "submittedAt": "2026-12-16"
     }
 ]
